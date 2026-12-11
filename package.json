@@ -1,0 +1,12 @@
+{
+  "name": "hires-flac-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tiered Hi-Res FLAC addon server (24-bit Hi-Res FLAC -> 16-bit Lossless FLAC) for Cloudflare Workers & local Python",
+  "scripts": {
+    "test": "node --test test/worker.test.mjs",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  }
+}
