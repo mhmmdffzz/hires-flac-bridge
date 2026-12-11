@@ -1,0 +1,14 @@
+{
+  "category:music": [
+    {
+      "id": "hires.flac.bridge.24bit",
+      "name": "Hi-Res FLAC 24-bit",
+      "version": "1.0.0",
+      "code": 1,
+      "type": "MODULE",
+      "description": "Internet Archive recordings with 24-bit FLAC and a sample rate of at least 48 kHz, verified by the Cloudflare bridge.",
+      "tags": ["HI-RES", "LOSSLESS", "FLAC"],
+      "download": "hires-flac-24bit.js"
+    }
+  ]
+}
